@@ -1,0 +1,10 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: task-api
+spec:
+  to:
+    kind: Service
+    name: task-api
+  port:
+    targetPort: 80
